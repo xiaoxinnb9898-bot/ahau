@@ -70,25 +70,25 @@
     <div class="container">
         <h1>图片与文件说明展示</h1>
 
-        <!-- 官网地址 已替换为 36447.cc -->
+        <!-- 官方网址：36447.cc -->
         <div class="website">官方网址：36447.cc</div>
         
-        <!-- 这里自动显示 文件.txt 里的内容 -->
+        <!-- 读取txt文本内容 -->
         <div class="txt-desc" id="textArea">加载说明文字中...</div>
 
-        <!-- 图片 -->
+        <!-- 已修改为你当前完整图片文件名 -->
         <div class="image-box">
-            <img src="图片.jpg" alt="展示图片">
+            <img src="话术单机器人数据图阿华.jpg" alt="机器人数据图">
         </div>
 
-        <!-- 文件下载 -->
+        <!-- 文件下载按钮 -->
         <div class="file-box">
             <a href="文件.pdf" class="download-btn" download>点击下载文件</a>
         </div>
     </div>
 
     <script>
-        // 读取 文件.txt
+        // 读取同文件夹内txt文件
         fetch('文件.txt')
             .then(res => res.text())
             .then(text => {
@@ -96,3 +96,4 @@
             })
     </script>
 </body>
+</html>
